@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WorkDNA AI</title>
+  </head>
+  <body>
+    <div id="root">
+      <div style="font-family: system-ui, sans-serif; padding: 32px; color: #0f172a;">
+        Loading WorkDNA AI...
+      </div>
+    </div>
+    <script>
+      window.addEventListener("error", function (event) {
+        var root = document.getElementById("root");
+        if (root) {
+          root.innerHTML =
+            '<div style="font-family: system-ui, sans-serif; padding: 32px; color: #991b1b;">' +
+            '<h1>WorkDNA AI frontend error</h1><pre style="white-space: pre-wrap;">' +
+            (event.message || "Unknown browser error") +
+            "</pre></div>";
+        }
+      });
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
